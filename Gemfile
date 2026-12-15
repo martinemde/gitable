@@ -10,4 +10,4 @@ gem "rspec", "~> 3.0"
 
 gem "standard", "~> 1.3"
 
-gem "simplecov", "~> 0.18"
+gem "simplecov", "~> 1.0"
